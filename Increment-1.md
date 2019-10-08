@@ -32,7 +32,10 @@ The Global admin has access to everything. He can create new organizations, assi
 
 In this project we are using MEAN Stack for building the dynamic web application. MEAN is a full stack JavaScript framework which is used to develop web application using MongoDB, Express JS, Angular JS and Node JS. Mongo DB is the Database and Express JS and Node JS are Server-Side Scripting Languages whereas, angular JS is Client-Side Scripting Language. And by using Node JS we are creating a chatbot which asks the questions dynamically based on the responses given by the end-user taking the survey. And coming to analyzing the responses received from the end-user we are using different machine learning algorithms for Collecting the features, filtering the features with high priority and then determine the emotion of the end user. 
 
-Web Application:
+
+
+## **Web Application:**
+
 1.	Registration Page
 
 This is the screenshot of the registration page. First time user should sign up before he can login to the application and all the fields in this page are mandatory. We have also included some validations like both password and confirm password are same and check all the fields are filled up after the user clicks sign up.
