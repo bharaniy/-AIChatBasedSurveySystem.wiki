@@ -28,6 +28,9 @@ In the web application which we are going to create there are three admins:
 
 The Global admin has access to everything. He can create new organizations, assign organization admins and assign roles to users. The organization admin can create/assign users to the organization, new question sets and assign them to the organization. Users will start the survey based on the question sets and these are the ones who forward the links to the students, workers, customers etc., based on the type of organization. The results of the survey shown in dashboard can be accessed by both users and organization admin, so that they can take appropriate measures. The Question sets, responses from the survey (both text and audio), Details of the organization and users are stored in the Database.
 
+Design of Features:
+
+
 ## **Implementation:** 
 
 In this project we are using MEAN Stack for building the dynamic web application. MEAN is a full stack JavaScript framework which is used to develop web application using MongoDB, Express JS, Angular JS and Node JS. Mongo DB is the Database and Express JS and Node JS are Server-Side Scripting Languages whereas, angular JS is Client-Side Scripting Language. And by using Node JS we are creating a chatbot which asks the questions dynamically based on the responses given by the end-user taking the survey. And coming to analyzing the responses received from the end-user we are using different machine learning algorithms for Collecting the features, filtering the features with high priority and then determine the emotion of the end user. 
