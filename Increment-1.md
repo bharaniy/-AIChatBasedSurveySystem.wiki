@@ -40,8 +40,7 @@ Mail ID : sg227@mail.umkc.edu
 
 ### **Contribution :** 
 
-Web App Implementation, Created Class Diagram, Created basic Chat-bot app implementation.
-
+Web App Implementation, Created Class Diagram, Implemented basic backend services and html pages 
 ### **Team member 4:**
 
 Name : Bharani Yellanki
@@ -52,7 +51,7 @@ Mail ID : byrq7@mail.umkc.edu
 
 ### **Contribution:**
 
- Web App Implementation, Created use-case diagrams, Implemented basic backend services and html pages.
+ Web App Implementation, Created use-case diagrams, Created basic Chat-bot app implementation.
 
 
 
