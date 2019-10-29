@@ -60,15 +60,17 @@ Mail ID : byrq7@mail.umkc.edu
 The main objective of this project is to create an AI driven feedback tool. Collecting responses from the users is most important touchpoint for most of the companies. And a recent survey results also predict that most of the users prefer conversational experience is far better than traditional survey experiences. By using this conversational interface an organization can interact with their customers more effectively and get to know about their opinions and what they really want. Conducting this kind of surveys frequently helps the organization to grow.
 
 ## **Procedure:** 
+In this project we are developing a chatbot which interacts with the users, ask’s them questions and get back responses either in the form of audio or text messages. Now the responses which are received from the survey through the chatbot are analyzed using sentimental analysis. These responses are classified into three types: Positive, Negative and Neutral and the statistics corresponding to the responses received are displayed on the dashboard. 
 
-Here we are creating a chatbot which interacts with the users, ask’s them questions and get back either audio or text responses. Then the responses received from the survey through the chatbot are analyzed using sentimental analysis. The responses received are classified into three types: Positive, negative and neutral and the corresponding statistics are displayed on the dashboard. 
-
-In the web application which we are going to create there are three admins:
+In the web application which we are creating have three admins. They are:
 1. Global Admin
 2. Organization Admin 
-3. Users. 
+3. Users 
 
-The Global admin has access to everything. He can create new organizations, assign organization admins and assign roles to users. The organization admin can create/assign users to the organization, new question sets and assign them to the organization. Users will start the survey based on the question sets and these are the ones who forward the links to the students, workers, customers etc., based on the type of organization. The results of the survey shown in dashboard can be accessed by both users and organization admin, so that they can take appropriate measures. The Question sets, responses from the survey (both text and audio), Details of the organization and users are stored in the Database.
+Global Admin: The Global admin is the one who has access to everything. He can create new organizations, assign organization admins and assign roles to users.
+Organization Admin: The organization admin can create/assign users to the organization, new question sets and assign them to the organization. 
+Users: Users are the one who will start the survey based on the question sets and these are the ones who forward the links to the students, workers, customers etc., based on the type of organization. 
+The results of the survey shown in dashboard can be accessed by both users and organization admin, so that they can take necessary measures to improve. The Credentials of the users, Question sets, responses from the survey (both text and audio), Details of the organization and users are stored in the Database.
 
 Design of Features:
 
@@ -82,7 +84,8 @@ Design of Features:
 
 ## **Implementation:** 
 
-In this project we are using MEAN Stack for building the dynamic web application. MEAN is a full stack JavaScript framework which is used to develop web application using MongoDB, Express JS, Angular JS and Node JS. Mongo DB is the Database and Express JS and Node JS are Server-Side Scripting Languages whereas, angular JS is Client-Side Scripting Language. And by using Node JS we are creating a chatbot which asks the questions dynamically based on the responses given by the end-user taking the survey. And coming to analyzing the responses received from the end-user we are using different machine learning algorithms for Collecting the features, filtering the features with high priority and then determine the emotion of the end user. 
+1).In this project we are using **MEAN Stack** for building the dynamic web application and a chatbot which asks questions dynamically based on the responses given by the end-user who is taking the survey. MEAN is a full stack JavaScript framework which is used to develop web application using MongoDB, Express JS, Angular JS and Node JS. Mongo DB is the Database and Express JS and Node JS are Server-Side Scripting Languages whereas, angular JS is Client-Side Scripting Language. A chatbot asks questions dynamically based on the responses given by the end-user who is taking the survey. 
+2).And the responses received from the end-user are analyzed by using different **machine learning algorithms** for Collecting the features, filtering the features with high priority and then determining the emotion of the end user i.e, positive, negative or neutral. 
 
 
 
@@ -93,15 +96,20 @@ In this project we are using MEAN Stack for building the dynamic web application
 This is the screenshot of the registration page. First time user should sign up before he can login to the application and all the fields in this page are mandatory. We have also included some validations like both password and confirm password are same and check all the fields are filled up after the user clicks sign up.
 
 ![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/1.png)
- 
+
+The details entered by the user in the registration page are now stored in mongodB. This is the screenshot of the details of the user stored in mongodB.
+
+![](https://user-images.githubusercontent.com/39362921/67731859-8ebbef00-f9c7-11e9-82f9-f8233155aa2b.png)
 
 ### **2. Login Page:**
 
-This is the screenshot of the login page. Here as the user enter’s his/her details it will check automatically if the credentials match with any of the user’s who have registered and if it matched it navigates to home page. If the credentials do not match then it prompts that username or password is wrong.
+This is the screenshot of the login page. Here as the user enter’s his/her details it will check automatically if the credentials match with any of the user’s who have registered and if it matches it navigates to home page. If the credentials do not match then it prompts that username or password is wrong.
 
 ![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/3.png)
  
+This is the screenshot of the console which indicates that the database is connected to the application, the details entered by the user are being saved in the database and the user is successfully logged in by entering valid credentials. Here, it also checks the user type i.e, if the user enters credentials belonging to a Organization Admin then it navigates to home page of Organization Admin.
 
+![](https://user-images.githubusercontent.com/39362921/67731846-895ea480-f9c7-11e9-9083-2a747ad92d86.png)
 
 ### **3. Forgot Password:**
 
@@ -111,7 +119,7 @@ If the user forgets his/her password, then by clicking forgot password button he
 
 ### **4. DashBoard:**
 
-This is the screenshot of the global admin page. Here the global admin can add, view, modify and delete organizations.
+This is the screenshot of the global admin page.Here the global admin can add, view, modify and delete organizations.
  
 ![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/4.png)
 
@@ -145,25 +153,29 @@ This is the screenshot of the global admin page. Here the global admin can add, 
  
 
 
-> **Here Organization Admin can delete professor data of particluar Organiazation.**
+> **Here Organization Admin can delete professor data of particular Organization.**
 
 
 ![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/11.png)
  
-**And this admin can add, view, modify and delete question sets. This is the screenshot of the web      page where the admin can add question sets.**
+**And this admin can add, view, modify and delete question sets. This is the screenshot of the web page where the admin can add question sets.**
 
 ![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/12.png)
  
 
 ## **6. User:**
  
-  This is the Home Page of the user where he/ she can select one of the questions sets which are available and the user can also see the results of the survey in the user’s dashboard.
+  This is the Home Page of the user where he/she can select one of the questions sets which are available and the user can also see the results of the survey in the user’s dashboard.
  
 As the User(Professor) selects the question set and specifies the E-mail id of the students and click send button then the link using which a student can connect to the chatbot to take the survey will be sent to their respective Mail ID’s.
  
 ![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/14.png)
 
 ![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/15.png)
+
+This is the screenshot of the mail sent to the users which contains the URL of the chatbot so that the user can give feedback
+
+![](https://user-images.githubusercontent.com/39362921/67731878-9e3b3800-f9c7-11e9-95e0-34e7725e2ec8.png)
 
 ## **Deployment of Chat-Bot:**
 
