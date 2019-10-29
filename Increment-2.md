@@ -72,6 +72,7 @@ In the web application which we are creating have three admins. They are:
 **Organization Admin:** The organization admin can create/assign users to the organization, new question sets and assign them to the organization. 
 
 **Users:** Users are the ones who will start the survey based on the question sets and these are the ones who forward the links to the students, workers, customers, etc., based on the type of organization. 
+
 The results of the survey shown in the dashboard can be accessed by both users and organization admin so that they can take necessary measures to improve. The Credentials of the users, Question sets, responses from the survey (both text and audio), Details of the organization and users are stored in the Database.
 
 Design of Features:
@@ -208,11 +209,11 @@ When clicked on StartRecording:
 
 ![image](https://user-images.githubusercontent.com/15259752/67735580-97fe8900-f9d2-11e9-8696-d2c47e771904.png)
 
-> When clicked on stoprecording:
+> When clicked on stop-recording:
 
 ![image](https://user-images.githubusercontent.com/15259752/67735588-9d5bd380-f9d2-11e9-8220-fa04f09b4d76.png)
 
-## **Sentiment Anlaysis:**
+## **Sentiment Analysis:**
 
  ### **Approach:**
 
@@ -229,7 +230,7 @@ In this sentiment Analysis part, User gives data to the chatbot, then chatbot sa
 
 <img width="1037" alt="Screen Shot 2019-10-28 at 9 16 02 PM" src="https://user-images.githubusercontent.com/15259752/67732161-7bf5ea00-f9c8-11e9-81c5-60b90ff3aa69.png">
 
-Here for learning the dataset, First audio files are converted into spectrograms images(which is a visualizing the change of a nonstationary signal’s frequency content over time. And then converted images split into train, test, Val and applied VGG16 model, which is a pre-trained model to extract features and then created a neural network model for classification.
+Here for learning the dataset, First audio files are converted into spectrograms images(which is a visualizing the change of a non stationary signal’s frequency content over time. And then converted images split into train, test, Val and applied VGG16 model, which is a pre-trained model to extract features and then created a neural network model for classification.
  
 <img width="1037" alt="Screen Shot 2019-10-28 at 9 16 28 PM" src="https://user-images.githubusercontent.com/15259752/67732169-7f897100-f9c8-11e9-83e2-c35574f4b04c.png">
 
