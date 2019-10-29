@@ -68,7 +68,9 @@ In the web application which we are creating have three admins. They are:
 3. Users 
 
 **Global Admin:** The Global admin is the one who has access to everything. He can create new organizations, assign organization admins and assign roles to users.
+
 **Organization Admin:** The organization admin can create/assign users to the organization, new question sets and assign them to the organization. 
+
 **Users:** Users are the one who will start the survey based on the question sets and these are the ones who forward the links to the students, workers, customers etc., based on the type of organization. 
 The results of the survey shown in dashboard can be accessed by both users and organization admin, so that they can take necessary measures to improve. The Credentials of the users, Question sets, responses from the survey (both text and audio), Details of the organization and users are stored in the Database.
 
@@ -84,16 +86,24 @@ Design of Features:
 
 ## **Implementation:** 
 
-1).In this project we are using **MEAN Stack** for building the dynamic web application and a chatbot which asks questions dynamically based on the responses given by the end-user who is taking the survey. MEAN is a full stack JavaScript framework which is used to develop applications using **MongoDB, Express JS, Angular JS and Node JS. **Mongo DB is the Database and Express JS and Node JS are Server-Side Scripting Languages whereas, angular JS is Client-Side Scripting Language. A chatbot asks questions dynamically based on the responses given by the end-user who is taking the survey. 
-2).And the responses received from the end-user are analyzed by using different **machine learning algorithms** for Collecting the features, filtering the features with high priority and then determining the emotion of the end user i.e, positive, negative or neutral. 
+1).In this project we are using **MEAN Stack** for building the dynamic web application and a chatbot which asks questions dynamically based on the responses given by the end-user who is taking the survey. MEAN is a full stack JavaScript framework which is used to develop applications. 
+The technologies used in this framework are
+ 
+ * MongoDB
+ * Express JS
+ * Angular JS 
+ * Node JS
 
+Mongo DB is the Database and Express JS and Node JS are Server-Side Scripting Languages whereas, angular JS is Client-Side Scripting Language. A chatbot asks questions dynamically based on the responses given by the end-user who is taking the survey. 
+
+2).And the responses received from the end-user are analyzed by using different **machine learning algorithms** for Collecting the features, filtering the features with high priority and then determining the emotion of the end user i.e, positive, negative or neutral. 
 
 
 ## **Web Application:**
 
 ### **1. Registration Page:**
 
-This is the screenshot of the registration page. First time user should sign up before he can login to the application and all the fields in this page are mandatory. We have also included some validations like both password and confirm password are same and check all the fields are filled up after the user clicks sign up.
+This is the screenshot of the registration page. The user must sign up before one can login to the application and all the fields in this registration page are mandatory. One cannot sign up without entering the details. We have also included some validations like both password and confirm password are same, check all the fields are filled up after the user clicks sign up and it also checks if the email is already stored in the database. If the email ID is already stored in database then it prompts that user already exists. 
 
 ![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/1.png)
 
