@@ -255,7 +255,7 @@ Finally, This is another pre-processing technique for data-augmentation, which i
 
 Work Completed: We have created a web application with login page, registration page, and different web pages for Organization Admin, Global Admin and User. So, that by validating the credentials entered by the user, based on the user type it navigates to Home Page of Organization Admin or Global Admin or User.The details entered by the user while registering is stored in mongodB and while logging in it checks if the credentials entered by the user are correct by comparing with the details stored in mongodB. 
 
-Work to be Completed: We have to display sentimental analysis result on the dashboard. 
+Work to be Completed: We have to display sentimental analysis result on the dashboard and have to connect the three web pages Organization Admin, Global Admin and Users to database.
 
 
 
