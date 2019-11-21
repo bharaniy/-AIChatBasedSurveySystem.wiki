@@ -292,9 +292,9 @@ Finally, This is another pre-processing technique for data-augmentation, which i
 
 ## **Implementation Status Report:**
 
-Work Completed: We have created a web application with a login page, registration page, and different web pages for Organization Admin, Global Admin, and User. So, that by validating the credentials entered by the user, based on the user type it navigates to Home Page of Organization Admin or Global Admin or User. The details entered by the user while registering are stored in MongoDB and while logging in it checks if the credentials entered by the user are correct by comparing with the details stored in MongoDB.Adding question sets by organization admin which is saved in the database. Implemented the audio part for the chat-bot application. Deployed the Sentiment Analysis model and create RESTAPI and deployed it in the Heroku.
+Work Completed: We have created a web application with a login page, registration page, and different web pages for Organization Admin, Global Admin, and User. So, that by validating the credentials entered by the user, based on the user type it navigates to Home Page of Organization Admin or Global Admin or User. The details entered by the user while registering are stored in MongoDB and while logging in it checks if the credentials entered by the user are correct by comparing with the details stored in MongoDB.Adding question sets by organization admin which is saved in the database. Implemented the audio part for the chat-bot application. Deployed the Sentiment Analysis model and created API and deployed it in the Heroku.
 
-Work to be Completed: We have to display sentimental analysis results on the dashboard. Deploying the audio emotion model and have to create RESTAPI to that and to be deployed in the Heroku.
+Work to be Completed: We have to display sentimental analysis results on the dashboard. Deploying the audio emotion model and have to create API to that and to be deployed in the Heroku.
 
 
 
