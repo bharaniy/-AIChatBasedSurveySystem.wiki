@@ -28,4 +28,3 @@ This is one of the test sample predction for the trained model.
 Finally, This is another pre-preocessing technique for data-augmentation, which is masing the spectrogram image by either time masking or frequency masking.
 
 <img width="1037" alt="Screen Shot 2019-10-28 at 9 17 55 PM" src="https://user-images.githubusercontent.com/15259752/67732182-84e6bb80-f9c8-11e9-8728-7f4cfc8e5b3a.png">
-
