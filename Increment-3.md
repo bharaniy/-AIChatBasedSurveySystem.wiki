@@ -136,7 +136,11 @@ This is the screenshot of the global admin page. Here the global admin can add, 
 ![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/5.png)
 
 ![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/6.png)
- 
+
+![](https://user-images.githubusercontent.com/39362921/69302856-99416100-0be0-11ea-82b3-b3e3658ba0ce.png)
+
+![](https://user-images.githubusercontent.com/39362921/69303115-5df36200-0be1-11ea-9415-abb3d24b17a3.png)
+
 
 >### **To Delete, User needs to select Organization Name**
 
@@ -172,7 +176,13 @@ This is the screenshot of the global admin page. Here the global admin can add, 
 
 ![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/12.png)
  
+![](https://user-images.githubusercontent.com/39362921/69303188-9f840d00-0be1-11ea-855b-22a389e97adf.png)
 
+![](https://user-images.githubusercontent.com/39362921/69303191-a3b02a80-0be1-11ea-9b02-c6d2bb9573e9.png)
+
+![](https://user-images.githubusercontent.com/39362921/69303206-add22900-0be1-11ea-8edc-02657c25e447.png)
+
+![](https://user-images.githubusercontent.com/39362921/69303221-c17d8f80-0be1-11ea-8d68-4bb191d0b1bf.png)
 ## **6. User:**
  
   This is the Home Page of the user where he/she can select one of the questions sets that are available and the user can also see the results of the survey in the user’s dashboard.
