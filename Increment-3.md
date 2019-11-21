@@ -201,6 +201,26 @@ This is the screenshot of the mail sent to the users which contain the URL of th
 
 ![](https://user-images.githubusercontent.com/39362921/67731878-9e3b3800-f9c7-11e9-95e0-34e7725e2ec8.png)
 
+## **7. Email template for student:**
+Student will get email for respective professor’s evaluation in below format.
+After clicking on link student will connect to Chatbot.
+
+![](https://user-images.githubusercontent.com/39362921/69303779-db1fd680-0be3-11ea-8af6-80f03788b0f8.png))
+
+## **8. Dashboard graph:**
+Here we are showing graph according to per evaluation.
+
+![](https://user-images.githubusercontent.com/39362921/69303787-e4a93e80-0be3-11ea-8ce0-9cd537525577.png)
+
+On ‘x’ axis we are showing professor’s evaluation set and on ‘y’ axis we are showing count of student responses for professor’s evaluation .
+Suppose there are 7 students and professor has asked only 2 questions then total count of responses should be 14. Thus, we have 7 positive responses, 5 Negative and 2 Neutral responses.
+
+![](https://user-images.githubusercontent.com/39362921/69303796-ec68e300-0be3-11ea-802b-048f93aa973c.png)
+
+![](https://user-images.githubusercontent.com/39362921/69303804-f4288780-0be3-11ea-97dc-4c9dd2feda60.png)
+
+![](https://user-images.githubusercontent.com/39362921/69303812-fb4f9580-0be3-11ea-973d-c8ed9c455483.png)
+
 ## **Deployment of Chat-Bot:**
 
 ### **ChatBot:**
