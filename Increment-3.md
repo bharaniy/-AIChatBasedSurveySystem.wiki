@@ -182,7 +182,7 @@ This is the screenshot of the global admin page. Here the global admin can add, 
 
 ![](https://user-images.githubusercontent.com/39362921/69303191-a3b02a80-0be1-11ea-9b02-c6d2bb9573e9.png)
 
-### Retreiving and displaying the stored details from database.
+### Retrieving and displaying the stored details frRetrievingom database.
 
 ![](https://user-images.githubusercontent.com/39362921/69303206-add22900-0be1-11ea-8edc-02657c25e447.png)
 
@@ -202,18 +202,18 @@ This is the screenshot of the mail sent to the users which contain the URL of th
 ![](https://user-images.githubusercontent.com/39362921/67731878-9e3b3800-f9c7-11e9-95e0-34e7725e2ec8.png)
 
 ## **7. Email template for student:**
-Student will get email for respective professor’s evaluation in below format.
-After clicking on link student will connect to Chatbot.
+The student will get an email for the respective professor’s evaluation in the below format.
+After clicking on the link student will connect to Chatbot.
 
 ![](https://user-images.githubusercontent.com/39362921/69303779-db1fd680-0be3-11ea-8af6-80f03788b0f8.png))
 
 ## **8. Dashboard graph:**
-Here we are showing graph according to per evaluation.
+Here we are showing a graph according to per evaluation.
 
 ![](https://user-images.githubusercontent.com/39362921/69303787-e4a93e80-0be3-11ea-8ce0-9cd537525577.png)
 
-On ‘x’ axis we are showing professor’s evaluation set and on ‘y’ axis we are showing count of student responses for professor’s evaluation .
-Suppose there are 7 students and professor has asked only 2 questions then total count of responses should be 14. Thus, we have 7 positive responses, 5 Negative and 2 Neutral responses.
+On the ‘x’ axis we are showing the professor’s evaluation set and on the ‘y’ axis we are showing count of student responses for professor’s evaluation.
+Suppose there are 7 students and the professor has asked only 2 questions then the total count of responses should be 14. Thus, we have 7 positive responses, 5 Negative and 2 Neutral responses.
 
 ![](https://user-images.githubusercontent.com/39362921/69303796-ec68e300-0be3-11ea-802b-048f93aa973c.png)
 
@@ -279,11 +279,11 @@ Finally, This is another pre-processing technique for data-augmentation, which i
 
 <img width="1037" alt="Screen Shot 2019-10-28 at 9 17 55 PM" src="https://user-images.githubusercontent.com/15259752/67732182-84e6bb80-f9c8-11e9-8728-7f4cfc8e5b3a.png">
 
-### Deployment of Sentiment Analysis Flask app into heroku.
+### Deployment of Sentiment Analysis Flask app into Heroku.
 
 ![](https://user-images.githubusercontent.com/15259752/69303792-ea9f1f80-0be3-11ea-9272-0ca396389ca3.png)
 
-### This is the predicted result obtained through deployed app.
+### This is the predicted result obtained through the deployed app.
 ![](https://user-images.githubusercontent.com/15259752/69303800-f12d9700-0be3-11ea-9bb0-52e5929d2ade.png)
 
 ## **Project Management:**
@@ -292,9 +292,9 @@ Finally, This is another pre-processing technique for data-augmentation, which i
 
 ## **Implementation Status Report:**
 
-Work Completed: We have created a web application with a login page, registration page, and different web pages for Organization Admin, Global Admin, and User. So, that by validating the credentials entered by the user, based on the user type it navigates to Home Page of Organization Admin or Global Admin or User. The details entered by the user while registering are stored in MongoDB and while logging in it checks if the credentials entered by the user are correct by comparing with the details stored in MongoDB. 
+Work Completed: We have created a web application with a login page, registration page, and different web pages for Organization Admin, Global Admin, and User. So, that by validating the credentials entered by the user, based on the user type it navigates to Home Page of Organization Admin or Global Admin or User. The details entered by the user while registering are stored in MongoDB and while logging in it checks if the credentials entered by the user are correct by comparing with the details stored in MongoDB.Adding question sets by organization admin which is saved in the database. Implemented the audio part for the chat-bot application. Deployed the Sentiment Analysis model and create RESTAPI and deployed it in the Heroku.
 
-Work to be Completed: We have to display sentimental analysis results on the dashboard.
+Work to be Completed: We have to display sentimental analysis results on the dashboard. Deploying the audio emotion model and have to create RESTAPI to that and to be deployed in the Heroku.
 
 
 
