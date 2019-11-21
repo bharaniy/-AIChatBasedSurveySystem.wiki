@@ -78,11 +78,11 @@ Design of Features:
 
 ## **UML Class Diagram:**
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/casediagram.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/casediagram.png)
 
 ## **UML Use-Case Diagram:**
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/Untitled%20Document.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/Untitled%20Document.png)
 
 ## **Implementation:** 
 
@@ -105,7 +105,7 @@ Mongo DB is the Database and Express JS and Node JS are Server-Side Scripting La
 
 This is the screenshot of the registration page. The user must sign up before one can log in to the application and all the fields on this registration page are mandatory. One cannot sign up without entering the details. We have also included some validations like both password and confirm password are same, check all the fields are filled up after the user clicks to sign up and it also checks if the email is already stored in the database. If the email ID is already stored in the database then it prompts that user already exists. 
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/1.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/1.png)
 
 The details entered by the user in the registration page are now stored in MongoDB. This is the screenshot of the details of the user stored in MongoDB.
 
@@ -115,7 +115,7 @@ The details entered by the user in the registration page are now stored in Mongo
 
 This is the screenshot of the login page. Here as the user enters his/her details it will check automatically if the credentials match with any of the users who have registered and if it matches it navigates to the home page. If the credentials do not match then it prompts that username or password is wrong.
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/3.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/3.png)
  
 This is the screenshot of the console which indicates that the database is connected to the application, the details entered by the user are being saved in the database and the user is successfully logged in by entering valid credentials. Here, it also checks the user type i.e, if the user enters credentials belonging to an Organization Admin then it navigates to the home page of Organization Admin.
 
@@ -125,52 +125,52 @@ This is the screenshot of the console which indicates that the database is conne
 
 If the user forgets his/her password, then by clicking the forgot password button he will be navigated to this page. Here as the user enters his email and clicks send email then an email with a new password will be sent to the users' accounts.
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/2.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/2.png)
 
 ### **4. DashBoard:**
 
 This is the screenshot of the global admin page. Here the global admin can add, view, modify and delete organizations.
  
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/4.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/4.png)
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/5.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/5.png)
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/6.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/6.png)
  
 
 >### **To Delete, User needs to select Organization Name**
 
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/7.png) 
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/7.png) 
 
 
 > 5.If the user is an organization admin
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/8.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/8.png)
  
 
 **This is the home page of an organization admin. He/she can also view the results of the surveys created by the users.**
  
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/9.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/9.png)
 
  
 
 > **Here he/she(admin) can add, view, delete and modify users.**
 
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/10.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/10.png)
  
 
 
 > **Here Organization Admin can delete professor data of particular Organization.**
 
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/11.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/11.png)
  
 **And this admin can add, view, modify and delete question sets. This is the screenshot of the web page where the admin can add question sets.**
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/12.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/12.png)
  
 
 ## **6. User:**
@@ -179,9 +179,9 @@ This is the screenshot of the global admin page. Here the global admin can add, 
  
 As the User(Professor) selects the question set and specifies the E-mail id of the students and clicks the send button then the link using which a student can connect to the chatbot to take the survey will be sent to their respective Mail ID’s.
  
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/14.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/14.png)
 
-![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/master/Documentation/15.png)
+![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/15.png)
 
 This is the screenshot of the mail sent to the users which contain the URL of the chatbot so that the user can give feedback
 
