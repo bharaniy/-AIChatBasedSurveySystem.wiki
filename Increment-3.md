@@ -175,10 +175,14 @@ This is the screenshot of the global admin page. Here the global admin can add, 
 **And this admin can add, view, modify and delete question sets. This is the screenshot of the web page where the admin can add question sets.**
 
 ![](https://github.com/bharaniy/-AIChatBasedSurveySystem/blob/SecondIncrement/Documentation/12.png)
- 
+
+### Displaying the question Sets.
+
 ![](https://user-images.githubusercontent.com/39362921/69303188-9f840d00-0be1-11ea-855b-22a389e97adf.png)
 
 ![](https://user-images.githubusercontent.com/39362921/69303191-a3b02a80-0be1-11ea-9b02-c6d2bb9573e9.png)
+
+### Retreiving and displaying the stored details from database.
 
 ![](https://user-images.githubusercontent.com/39362921/69303206-add22900-0be1-11ea-8edc-02657c25e447.png)
 
