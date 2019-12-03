@@ -256,6 +256,9 @@ When clicked on StartRecording:
 
 ![image](https://user-images.githubusercontent.com/15259752/67735588-9d5bd380-f9d2-11e9-8220-fa04f09b4d76.png)
 
+The feedback given by the students is recorded and saved in MongoDB through an Nodejs API.
+![](https://user-images.githubusercontent.com/54335412/70023829-2def7b80-155e-11ea-974d-66d7292d9b6b.jpeg)
+
 ## **Sentiment Analysis:**
 
  ### **Approach:**
