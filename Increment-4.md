@@ -15,7 +15,8 @@ Mail Id: ncg4q@mail.umkc.edu
 Class Id: 4
 
 ### **Contribution :** 
-Created a Sentiment analysis model and Implemented a Restful API and deployed in the Heroku Platform. 
+Implementation of a Restful API of a developed Sentiment analysis model and its deployment in the Heroku Platform.
+
 
 ### **Team Member 2:**
 
@@ -26,8 +27,8 @@ Mail Id: rmtcxk@mail.umkc.edu
 Class Id: 26
 
 ### **Contribution:**
+Creation of dashboard application components, storage of details in database.
 
-Implemented the dashboard application components and created services to store the details in the database.
 
 ### **Team member 3:**
 
@@ -39,7 +40,7 @@ Mail ID: sg227@mail.umkc.edu
 
 ### **Contribution :** 
 
-Created Backend Services for dashboard application. Started implementing storing question sets to the database.
+Created Backend Services for dashboard application and implementation of storing question sets to the database.
 
 ### **Team member 4:**
 
@@ -51,7 +52,8 @@ Mail ID: byrq7@mail.umkc.edu
 
 ### **Contribution:**
 
-Implementing Audio recording for chat-bot application, Started implementing storing of text and audio files in the database.
+Creation of Chatbot, adding the Audio recording for the answers. Storage of responses in database.
+
 
 
 ## **Objective:** 
