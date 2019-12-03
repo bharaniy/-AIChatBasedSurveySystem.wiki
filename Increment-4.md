@@ -291,12 +291,13 @@ Finally, This is another pre-processing technique for data-augmentation, which i
 
 ### Deployment of Sentiment Analysis Flask app into Heroku.
 
-![](https://user-images.githubusercontent.com/54335412/70022833-28dcfd00-155b-11ea-99b8-49aa2aa934bc.jpeg)
-
-![]((https://user-images.githubusercontent.com/54335412/70022784-064ae400-155b-11ea-9d48-532a83b861c0.jpeg)
+![](https://user-images.githubusercontent.com/15259752/69303792-ea9f1f80-0be3-11ea-9272-0ca396389ca3.png)
 
 ### This is the predicted result obtained through the deployed app.
 
+![](https://user-images.githubusercontent.com/54335412/70023640-b4578d80-155d-11ea-8f7b-ffa313cccedc.jpeg)
+
+![](https://user-images.githubusercontent.com/54335412/70023641-b4578d80-155d-11ea-83b1-24b248ee758a.jpeg)
 
 
 ## **Project Management:**
